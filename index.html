@@ -1371,7 +1371,6 @@ function workshopBanner(){
   return `<article class="wk" aria-label="${esc(w.acronym)} workshop">
     <div class="wk-bg" style="background-image:url(${ASSETS.wk_banner})" aria-hidden="true"></div>
     <div class="wk-main">
-      <img class="wk-logo" src="${ASSETS.flaire_logo}" alt="FLAIRE-NextG">
       <ul class="wk-tags"><li>Workshop</li><li>${esc(w.acronym)}</li><li>${open?"Call for papers open":"Submissions closed"}</li></ul>
       <h2>${esc(w.title)}</h2>
       <p class="wk-host">${esc(w.host)}</p>
